@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Odev2.MainPage"
+             Title="Ana Sayfa">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="24" Spacing="18" HorizontalOptions="Center">
+
+            <Frame  HasShadow="True"  Padding="2" HorizontalOptions="Center">
+                <Image Source="pp.png" Margin="100,50" HeightRequest="400" WidthRequest="300" Aspect="AspectFill"/>
+            </Frame>
+
+            <Label Text="Şeyda Okcu - 23010310054" FontSize="25" FontAttributes="Bold"  HorizontalOptions="Center"/>
+            <Label Text="Bartın Üniversitesi Bilgisayar Mühendisliği" FontSize="14"  FontAttributes="Bold" HorizontalOptions="Center"/>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

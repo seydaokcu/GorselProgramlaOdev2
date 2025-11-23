@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Shell
+    x:Class="Odev2.AppShell"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:local="clr-namespace:Odev2">
+    <FlyoutItem Title="Ana Sayfa"
+                Route="MainPage">
+        <ShellContent
+            Title="🏠 Ana Sayfa"
+            ContentTemplate="{DataTemplate local:MainPage}" />
+    </FlyoutItem>
+
+    <FlyoutItem Title="Kredi Hesaplama"
+                Route="KrediHesaplamaPage">
+        <ShellContent
+            Title="Kredi Hesaplama"
+            ContentTemplate="{DataTemplate local:KrediHesaplamaPage}" />
+    </FlyoutItem>
+
+    <FlyoutItem Title="VKİ Hesaplama"
+                Route="VkiHesaplamaPage">
+        <ShellContent
+            Title="VKİ Hesaplama"
+            ContentTemplate="{DataTemplate local:VkiHesaplamaPage}" />
+    </FlyoutItem>
+
+    <FlyoutItem Title="Renk Seçici"
+                Route="RenkSeciciPage">
+        <ShellContent
+            Title="Renk Seçici"
+            ContentTemplate="{DataTemplate local:RenkSeciciPage}" />
+    </FlyoutItem>
+
+</Shell>

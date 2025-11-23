@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Odev2.RenkSeciciPage"
+             Title="RenkSeciciPage">
+    <ContentPage.Content>
+        <StackLayout Padding="20" Spacing="25">
+
+            <!-- Kırmızı Slider -->
+            <StackLayout Orientation="Horizontal" VerticalOptions="Center">
+                <Label Text="Red:" FontSize="16" WidthRequest="60"/>
+                <Slider x:Name="RedSlider" Minimum="0" Maximum="255" Value="128"
+                        ValueChanged="OnSliderValueChanged" HorizontalOptions="FillAndExpand"/>
+                <Label x:Name="RedLabel" Text="128" WidthRequest="50" HorizontalTextAlignment="Center"/>
+            </StackLayout>
+
+ 
+            <StackLayout Orientation="Horizontal" VerticalOptions="Center">
+                <Label Text="Green:" FontSize="16" WidthRequest="60"/>
+                <Slider x:Name="GreenSlider" Minimum="0" Maximum="255" Value="128"
+                        ValueChanged="OnSliderValueChanged" HorizontalOptions="FillAndExpand"/>
+                <Label x:Name="GreenLabel" Text="128" WidthRequest="50" HorizontalTextAlignment="Center"/>
+            </StackLayout>
+
+            <StackLayout Orientation="Horizontal" VerticalOptions="Center">
+                <Label Text="Blue:" FontSize="16" WidthRequest="60"/>
+                <Slider x:Name="BlueSlider" Minimum="0" Maximum="255" Value="128"
+                        ValueChanged="OnSliderValueChanged" HorizontalOptions="FillAndExpand"/>
+                <Label x:Name="BlueLabel" Text="128" WidthRequest="50" HorizontalTextAlignment="Center"/>
+            </StackLayout>
+
+         
+            <Label x:Name="RenkKodLabel" Text="#808080" FontSize="20" FontAttributes="Bold"
+                   HorizontalOptions="Center"/>
+
+            <HorizontalStackLayout HorizontalOptions="Center" Spacing="20">
+              
+                <Button Text="Rastgele Renk" Clicked="RastgeleRenk_Clicked"/>
+                <Button Text="Kopyala" Clicked="Kopyala_Clicked"/>
+            </HorizontalStackLayout>
+
+        </StackLayout>
+    </ContentPage.Content>
+</ContentPage>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Odev2.VkiHesaplamaPage"
+             Title="Vki Hesaplama">
+    <ContentPage.Content>
+        <StackLayout Padding="20" Spacing="30">
+
+            <!-- Kilo Slider -->
+            <Label Text="Kilo (kg)" FontSize="18"/>
+            <Slider x:Name="KiloSlider" Minimum="30" Maximum="200" Value="70"
+                    ValueChanged="OnSliderValueChanged"/>
+            <Label x:Name="KiloLabel" Text="70 kg" FontSize="16" HorizontalOptions="Center"/>
+
+            <!-- Boy Slider -->
+            <Label Text="Boy (cm)" FontSize="18"/>
+            <Slider x:Name="BoySlider" Minimum="100" Maximum="220" Value="170"
+                    ValueChanged="OnSliderValueChanged"/>
+            <Label x:Name="BoyLabel" Text="170 cm" FontSize="16" HorizontalOptions="Center"/>
+
+            <!-- VKİ Sonucu -->
+            <Label Text="VKİ:" FontSize="18"/>
+            <Label x:Name="VkiLabel" Text="24.22" FontSize="22" FontAttributes="Bold"
+                   HorizontalOptions="Center"/>
+
+            <!-- VKİ Kategorisi -->
+            <Label x:Name="KategoriLabel" Text="Normal Kilolu" FontSize="20"
+                   HorizontalOptions="Center" TextColor="Blue"/>
+
+        </StackLayout>
+    </ContentPage.Content>
+</ContentPage>
